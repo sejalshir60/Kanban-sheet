@@ -196,13 +196,41 @@ npm test
 - Drag and drop uses the browser's native API, which does not work on touch screens; the dropdown on each card is the mobile alternative.
 - There are no automated front-end tests.
 
-I used the **Code0 VS Code extension** while working on this project. Notes on specific tasks:
+## AI Development Experience – Code0
 
-### 1. _Task name (e.g. "Explaining the auth middleware")_
-- **What I asked Code0:** _the prompt or request_
-- **What it did / how it helped:** _summary_
-- **What I verified independently:** _e.g. ran the test, read the code, tried a bad token in Postman_
-- **Outcome:** _what changed in the project_
+I used the Code0 VS Code extension as a development
+assistant during this project.
 
+### Task 1: Project Architecture
+- **How Code0 helped:** Suggested a structured folder
+  architecture for the MERN application.
+- **Independent verification:** I reviewed the folder
+  responsibilities and imports.
+- **Outcome:** A more organized and maintainable project.
 
-_
+### Task 2: React Component Development
+- **How Code0 helped:** Assisted in creating reusable
+  form components.
+- **Independent verification:** I tested form
+  submissions and validation messages.
+- **Outcome:** Functional and reusable UI components.
+
+### Task 3: REST API Development
+- **How Code0 helped:** Suggested CRUD API implementation.
+- **Independent verification:** I tested API endpoints
+  using Postman with valid and invalid inputs.
+- **Outcome:** Working CRUD operations.
+
+### Task 4: MongoDB Integration
+- **How Code0 helped:** Assisted with Mongoose schemas.
+- **Independent verification:** I checked records in
+  MongoDB after create, update and delete operations.
+- **Outcome:** Successful database integration.
+
+### Task 5: Testing and Debugging
+- **How Code0 helped:** Suggested improvements to
+  error handling and identified possible bugs.
+- **Independent verification:** I reproduced issues,
+  applied fixes and retested the workflows.
+- **Outcome:** Improved application reliability.
+
